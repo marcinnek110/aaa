@@ -1,0 +1,48 @@
+body {
+    width: 1000px;
+    margin-left: 200px;
+}
+#baner {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    height: 200px;
+}
+#lewy {
+    background-color: dodgerblue;
+    width: 50%;
+    height: 300px;
+    float: left;
+}
+#prawy {
+    background-color: cornflowerblue;
+    width: 50%;
+    height: 300px;
+    float: left;
+}
+#dolny {
+    background-color: cornflowerblue;
+    text-align: center;
+    height: 200px;
+    clear: both;
+}
+#stopka {
+    background-color: navy;
+    color: white;
+}
+a {
+    background-color: yellow;
+    color: blue;
+    padding: 10px;
+}
+p {
+    padding: 5px;
+}
+h3 {
+    padding: 5px;
+}
+#prawy img {
+    float: right;
+    height: 275px;
+    width: 750px;
+}

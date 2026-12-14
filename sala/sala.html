@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Sala Bankietowa Raj</title>
+    <link rel="stylesheet" href="styl5.css">
+</head>
+<body>
+    <section id="baner">
+        <h1><img src="logo2.png" alt="logo"> Sala Bankietowa "Raj" <img src="logo2.png" alt="logo"></h1>
+    </section>
+
+    <section id="lewy">
+        <h3>Sala bankietowa Raj</h3>
+        <p>ul. Przemysłowa 5, 56-156 Opole</p>
+        <p>Tel. 600200100</p>
+        <p><a href="regulamin.txt">czytaj regulamin</a></p>
+    </section>
+
+    <section id="prawy">
+        <h3>Oferujemy</h3>
+        <ul>
+            <li>Wesela</li>
+            <li>Bankiety</li>
+            <li>Konferencje</li>
+        </ul>
+    </section>
+
+    <section id="dolny">
+        <h3>Ile będzie kosztowało moje wesele?</h3>
+        Podaj liczbę gości: <input type="number" id="goscie"><br>
+        <input type="checkbox" id="poprawiny"> Wesele z poprawinami?<br>
+        <button onclick="oblicz()">Oblicz koszt</button>
+        <p id="wynik"></p>
+    </section>
+
+    <section id="stopka">
+        Stronę internetową opracował: Twoje Nazwisko
+    </section>
+
+    <script>
+        function oblicz() {
+            var goscie = Number(document.getElementById("goscie").value);
+            var poprawiny = document.getElementById("poprawiny").checked;
+            var koszt = goscie * 150;
+            if (poprawiny) {
+                koszt = koszt * 1.3;
+            }
+            document.getElementById("wynik").innerHTML = "Koszt Twojego wesela to " + koszt + " złotych";
+        }
+    </script>
+</body>
+</html>
